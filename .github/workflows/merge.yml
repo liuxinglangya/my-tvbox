@@ -2,36 +2,108 @@ name: Auto Merge TVBox Sources
 
 on:
   workflow_dispatch:
+
   schedule:
     - cron: "0 3 * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: tvbox-auto-merge
+  cancel-in-progress: false
+
 jobs:
   merge:
     runs-on: ubuntu-latest
 
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+    timeout-minutes: 15
 
+    steps:
+      # 1. 获取仓库代码
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      # 2. 安装 Python
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      # 3. 运行点播源合并脚本
       - name: Merge TVBox sources
-        run: python merge.py
-
-      - name: Save merged.json
         run: |
+          python merge.py
+
+      # 4. 检查生成文件
+      - name: Verify merged.json
+        run: |
+          python -m json.tool merged.json > /dev/null
+          echo "merged.json is valid JSON"
+
+      # 5. 同步最新代码并保存合并结果
+      - name: Save merged.json
+        shell: bash
+        run: |
+          set -e
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          # 暂存生成的文件
+          cp merged.json /tmp/tvbox-merged.json
+
+          # 获取远程仓库最新版本
+          git fetch origin main
+
+          # 切换到最新的 main
+          git reset --hard origin/main
+
+          # 恢复刚才生成的文件
+          cp /tmp/tvbox-merged.json merged.json
+
+          # 添加文件
           git add merged.json
 
-          if ! git diff --cached --quiet; then
-            git commit -m "Auto update TVBox sources"
-            git push
+          # 没有变化就正常结束
+          if git diff --cached --quiet; then
+            echo "No changes detected"
+            exit 0
           fi
+
+          # 提交更新
+          git commit -m "Auto update TVBox sources"
+
+          # 推送失败时重新同步并重试
+          for attempt in 1 2 3; do
+
+            if git push origin HEAD:main; then
+              echo "Update successful"
+              exit 0
+            fi
+
+            echo "Push failed, retrying..."
+
+            git fetch origin main
+
+            git reset --hard origin/main
+
+            cp /tmp/tvbox-merged.json merged.json
+
+            git add merged.json
+
+            if git diff --cached --quiet; then
+              echo "Already up to date"
+              exit 0
+            fi
+
+            git commit -m "Auto update TVBox sources"
+
+            sleep 3
+          done
+
+          echo "Failed to push after retries"
+          exit 1
