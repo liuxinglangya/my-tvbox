@@ -251,6 +251,12 @@ def process_source(url, depth=0):
 
 
 def main():
+    result["lives"].append({
+        "name": "我的直播源",
+        "type": 0,
+        "url": "http://8.138.7.223/live.txt",
+        "playerType": 1
+    })
 
     with open(INPUT, "r", encoding="utf-8-sig") as f:
         depot = json.load(f)
