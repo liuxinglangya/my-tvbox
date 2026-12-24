@@ -8987,6 +8987,12 @@
   ],
   "lives": [
     {
+      "name": "我的直播源",
+      "type": 0,
+      "url": "http://8.138.7.223/live.txt",
+      "playerType": 1
+    },
+    {
       "name": "Kimentanm",
       "type": 0,
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
