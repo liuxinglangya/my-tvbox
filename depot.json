@@ -1,12 +1,17 @@
+
 {
-"urls": [
-{
-"name": "主线路",
-"url": "https://9280.kstore.vip/aiwex.json"
-},
-{
-"name": "备用线路",
-"url": "http://fty.888484.xyz/tv"
-}
-]
+  "urls": [
+    {
+      "name": "主线路",
+      "url": "https://9280.kstore.vip/aiwex.json"
+    },
+    {
+      "name": "备用线路",
+      "url": "http://fty.888484.xyz/tv"
+    },
+    {
+      "name": "GitHub聚合线路",
+      "url": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/tvbox.json"
+    }
+  ]
 }
