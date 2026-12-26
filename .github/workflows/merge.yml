@@ -45,7 +45,11 @@ jobs:
       - name: Verify merged.json
         run: |
           python -m json.tool merged.json > /dev/null
+
+          python -c "import json; d=json.load(open('merged.json',encoding='utf-8')); print('Live configs:',len(d.get('lives',[]))); assert d.get('lives'), 'Missing live configs'"
+
           echo "merged.json is valid JSON"
+
 
       # 5. 同步最新代码并保存合并结果
       - name: Save merged.json
