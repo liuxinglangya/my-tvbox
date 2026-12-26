@@ -275,6 +275,9 @@ def main():
         raise RuntimeError(
             "未获取到任何点播站点，保留旧配置"
         )
+    result["lives"] = [{
+        "name": "我的去重直播源",
+       
 
     output = Path(OUTPUT)
     temporary = output.with_suffix(".json.tmp")
