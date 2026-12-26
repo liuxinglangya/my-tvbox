@@ -270,6 +270,24 @@ def main():
 
         if url:
             process_source(url)
+    result.setdefault("lives", [])
+
+    live_url = "https://liuxinglangya.github.io/my-tvbox/live.txt"
+
+    result["lives"] = [
+        live for live in result["lives"]
+        if not (
+            isinstance(live, dict)
+            and live.get("name") == "我的去重直播源"
+        )
+    ]
+
+    result["lives"].append({
+        "name": "我的去重直播源",
+        "type": 1,
+        "url": live_url,
+        "playerType": 1
+    })
 
     if not result["sites"]:
         raise RuntimeError(
