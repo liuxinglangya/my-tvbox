@@ -277,8 +277,10 @@ def main():
         )
     result["lives"] = [{
         "name": "我的去重直播源",
-       
-
+        "type": 0,
+        "url": "https://liuxinglangya.github.io/my-tvbox/live.txt",
+        "playerType": 1
+    }]
     output = Path(OUTPUT)
     temporary = output.with_suffix(".json.tmp")
 
