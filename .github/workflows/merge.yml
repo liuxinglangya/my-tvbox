@@ -58,7 +58,7 @@ jobs:
 
           # 暂存生成的文件
           cp merged.json /tmp/tvbox-merged.json
-cp live.txt /tmp/tvbox-live.txt
+          cp live.txt /tmp/tvbox-live.txt
 
 
           # 获取远程仓库最新版本
@@ -69,7 +69,7 @@ cp live.txt /tmp/tvbox-live.txt
 
           # 恢复刚才生成的文件
           cp /tmp/tvbox-merged.json merged.json
-cp /tmp/tvbox-live.txt live.txt
+          cp /tmp/tvbox-live.txt live.txt
 
           # 添加文件
           git add merged.json live.txt
