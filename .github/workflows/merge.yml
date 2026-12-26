@@ -37,6 +37,9 @@ jobs:
       - name: Merge TVBox sources
         run: |
           python merge.py
+      - name: Merge live channels
+        run: |
+          python merge_live.py
 
       # 4. 检查生成文件
       - name: Verify merged.json
@@ -66,7 +69,7 @@ jobs:
           cp /tmp/tvbox-merged.json merged.json
 
           # 添加文件
-          git add merged.json
+          git add merged.json live.txt
 
           # 没有变化就正常结束
           if git diff --cached --quiet; then
