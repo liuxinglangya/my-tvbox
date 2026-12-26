@@ -98,8 +98,10 @@ jobs:
             git reset --hard origin/main
 
             cp /tmp/tvbox-merged.json merged.json
+            cp /tmp/tvbox-live.txt live.txt
 
-            git add merged.json
+            git add merged.json live.txt
+
 
             if git diff --cached --quiet; then
               echo "Already up to date"
