@@ -4149,19 +4149,25 @@
       "timeout": 60
     },
     {
+      "key": "merged_827296d462a9b201",
+      "name": "港湾 • 4K",
+      "type": 3,
+      "api": "csp_DianYingG",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://www.dyg123.net",
+          "https://www.dyg123.cc"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "merged_ea2518e7f171156b",
       "name": "搬运 • 4K",
       "type": 3,
       "api": "csp_BanYunDao",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 60
-    },
-    {
-      "key": "merged_518a67f7103ce0ee",
-      "name": "港湾 • 4K",
-      "type": 3,
-      "api": "csp_DianYingG",
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60
@@ -4262,34 +4268,52 @@
       }
     },
     {
+      "key": "merged_7ae230b638496f6e",
+      "name": "微微 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeVivy",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "merged_c281e84760144a47",
       "name": "稀饭 • 动漫",
       "type": 3,
-      "api": "csp_AnimeXifan"
+      "api": "csp_AnimeXifan",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "merged_2901f61308c39e8f",
       "name": "巴士 • 动漫",
       "type": 3,
-      "api": "csp_AnimeBashi"
+      "api": "csp_AnimeBashi",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "merged_cf74318e2c9e3e75",
       "name": "吉里 • 动漫",
       "type": 3,
-      "api": "csp_AnimeGiri"
+      "api": "csp_AnimeGiri",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "merged_0a5f9757c7ea386c",
       "name": "花子 • 动漫",
       "type": 3,
-      "api": "csp_AnimeHuazi"
+      "api": "csp_AnimeHuazi",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "merged_db114194a4436f77",
       "name": "漫国 • 动漫",
       "type": 3,
-      "api": "csp_AnimeGHG"
+      "api": "csp_AnimeGHG",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "merged_7369819372ec2325",
