@@ -3184,7 +3184,7 @@
     },
     {
       "key": "merged_268c738572a292ef",
-      "name": "片单┃ <Fix瓜子>",
+      "name": "片单┃ <优化安卓4>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -6177,6 +6177,56 @@
       "filterable": 1
     },
     {
+      "key": "merged_8680cd57fa6b6411",
+      "name": "毒舌 • 电影",
+      "type": 3,
+      "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/毒舌电影.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "merged_8c0f7d861615c778",
+      "name": "可可 • 影视",
+      "type": 3,
+      "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/kkys.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "merged_790fb6576774d963",
+      "name": "阳光 • 影视",
+      "type": 3,
+      "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/yangguang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "merged_2856888c50787690",
+      "name": "番茄 • 动漫",
+      "type": 3,
+      "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/fqdm.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "merged_cd8738b156cb2738",
+      "name": "饭团 • 影视",
+      "type": 3,
+      "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/饭团影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
       "key": "merged_3990b9896587b156",
       "name": "世界 • 听书",
       "type": 3,
@@ -9063,7 +9113,7 @@
       "playerType": 1
     }
   ],
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg;md5;a04d6d7aaf9256629c06116f457d8901",
   "wallpaper": "https://www.loliapi.com/acg/",
   "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
   "doh": [
