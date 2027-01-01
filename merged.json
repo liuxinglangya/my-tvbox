@@ -3799,24 +3799,6 @@
       "changeable": 0
     },
     {
-      "key": "merged_7342a394a7125875",
-      "name": "天鹅 • APP",
-      "type": 3,
-      "api": "csp_AppTe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "merged_a812f25215589c6c",
-      "name": "看么 • APP",
-      "type": 3,
-      "api": "csp_KanJuMe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "merged_22405c5b32c016db",
       "name": "多多 • APP",
       "type": 3,
@@ -3831,24 +3813,6 @@
         "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
         "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "web-sign": "ddtvf65f3a83d8d9ad6f"
-      }
-    },
-    {
-      "key": "merged_9b5d62df65eb0ae9",
-      "name": "师兄 • APP",
-      "type": 3,
-      "api": "csp_AppV7",
-      "ext": {
-        "host": "http://appp.dsx.ac/ndsx.php",
-        "version": "4.0.6",
-        "version_number": "4006",
-        "pk_id": "com.qdsj.zxt.hzjc",
-        "build_time": "1790053427039",
-        "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
-        "apk_length": "59954699",
-        "platform": "",
-        "platform_version": "TP1A.220624.014",
-        "user_agent": "Dart/3.11 (dart:io)"
       }
     },
     {
@@ -4266,14 +4230,6 @@
       "style": {
         "type": "list"
       }
-    },
-    {
-      "key": "merged_7ae230b638496f6e",
-      "name": "微微 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeVivy",
-      "searchable": 1,
-      "quickSearch": 1
     },
     {
       "key": "merged_c281e84760144a47",
